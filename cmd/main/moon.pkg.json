@@ -1,0 +1,9 @@
+{
+  "is-main": true,
+  "import": [
+    {
+      "path": "aobaiwaki/monbit_project",
+      "alias": "lib"
+    }
+  ]
+}
